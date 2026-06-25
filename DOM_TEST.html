@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Example</title>
+  <style>
+    #msg {
+      font-size: 20px;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="title">Welcome!</h2>
+
+  <p id="msg">This is the original message.</p>
+
+  <input type="text" id="username" value="">
+
+  <button onclick="updatePage()">Click Me</button>
+
+  <script>
+    function updatePage() {
+      // تغيير النص داخل <h2>
+      document.getElementById("title").innerHTML = "Hello Shahad!";
+
+      // تغيير لون النص داخل <p>
+      document.getElementById("msg").style.color = "blue";
+
+      // تغيير محتوى <p>
+      document.getElementById("msg").innerHTML = "The message has been updated.";
+
+      // تعبئة input بقيمة
+      document.getElementById("username").value = "shahad123";
+    }
+  </script>
+
+</body>
+</html>

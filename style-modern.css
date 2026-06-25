@@ -1,0 +1,127 @@
+
+/* ========== BASE ========== */
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: linear-gradient(to right, #eef2f3, #8e9eab);
+    color: #2c3e50;
+    margin: 0;
+    direction: rtl;
+    padding-top: 80px;
+    text-align: center;
+}
+
+/* ========== NAVIGATION ========== */
+nav {
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    padding: 15px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ========== HERO SECTION ========== */
+.hero-section {
+    background: rgba(15, 32, 39, 0.7);
+    color: white;
+    padding: 50px 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1000px;
+    box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.3);
+}
+.hero-section h1, .hero-section h2 {
+    color: white;
+}
+.hero-section a {
+    color: #FFC107;
+    text-decoration: underline;
+}
+.hero-section a:hover {
+    color: #ffeb3b;
+}
+
+/* ========== CONTAINER ========== */
+.container {
+    margin: 30px auto;
+    max-width: 1100px;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* ========== FORMS ========== */
+form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border-right: 5px solid #1e3c72;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* ========== BUTTONS ========== */
+button {
+    background: #1e3c72;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+button:hover {
+    background: #2a5298;
+}
+
+/* ========== TABLES ========== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 18px;
+}
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+th {
+    background: #1e3c72;
+    color: white;
+}
+td {
+    background: #f8f9fa;
+}
+
+/* ========== LANGUAGE DROPDOWN ========== */
+.language-selector {
+    position: absolute;
+    top: 120px;
+    left: 100px;
+    z-index: 999;
+}
+.lang-dropdown {
+    width: 130px;
+    padding: 6px 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+}

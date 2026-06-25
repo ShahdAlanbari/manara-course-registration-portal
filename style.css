@@ -1,0 +1,495 @@
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    margin: 0;
+    direction: rtl;
+    background: linear-gradient(to right, #eef2f3, #8e9eab);
+    color: #2c3e50;
+}
+
+
+nav {
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    padding: 15px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s ease-in-out;
+}
+
+nav a:hover {
+    color: #FFC107;
+    text-decoration: underline;
+}
+
+
+.container {
+    margin-top: 120px;
+    padding: 30px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background: #1e3c72;
+    color: white;
+    font-weight: bold;
+}
+
+td {
+    background: #f8f9fa;
+}
+
+
+form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #1e3c72;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background: #1e3c72;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #2a5298;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #1e3c72;
+    overflow: hidden;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    display: inline-block;
+    color: blue;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #2a5298;
+}
+
+
+//--لزيادة الترتيب اذا لزم 
+.top-nav {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    background-color: #002f6c;
+    padding: 10px;
+}
+//--
+
+
+.center-section {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+.contact-link a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.language-selector select {
+    padding: 5px;
+    font-size: 16px;
+}
+
+
+.login-logo {
+    display: block;
+    margin: 0 auto 10px;
+    width: 150px; 
+    height: auto;
+}
+
+
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: url('background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            text-align: center;
+            direction: rtl;
+            margin: 0;
+            padding: 0;
+            color: #fff;
+        }
+
+        .container {
+            width: 80%;
+            margin: 30px auto;
+            background: rgba(0, 0, 100, 0.9);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        }
+
+        h2, h3 {
+            color: #FFD700;
+        }
+
+        
+        .course-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background: #ffffff;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .course-table th, .course-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+            color: #000;
+        }
+
+        .course-table th {
+            background-color: #0056b3;
+            color: white;
+        }
+
+        .course-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .course-table tr:hover {
+            background-color: #ddd;
+            transition: 0.3s;
+        }
+
+        
+        .register-btn {
+            background-color: #FFD700;
+            color: #000;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .register-btn:hover {
+            background-color: #ffa500;
+        }
+
+        
+        .package-select {
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            width: 100%;
+            text-align: center;
+        }
+
+    
+
+        body {
+            text-align: center;
+            background: url('office.jpg') no-repeat center center fixed; 
+            background-size: cover; 
+            color: #2c3e50;
+            font-family: 'Tajawal', sans-serif;
+            margin: 0;
+            padding-top: 80px;
+        }
+        nav {
+            background: rgba(30, 60, 114, 0.8); 
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+			
+        }
+        nav ul {
+            list-style: none; 
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center; 
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: color 0.3s ease-in-out;
+        }
+        nav a:hover {
+            color: #FFD700;
+        }
+        .hero-section {
+            background: rgba(15, 32, 39, 0.7); 
+            color: blue;
+            padding: 50px 20px;
+            border-radius: 10px;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 1000px;
+            box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.3);
+        }
+        .cta-button {
+            background-color: #FFC107;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+            color: black;
+            border-radius: 8px;
+            display: inline-block;
+            margin-top: 25px;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .cta-button:hover {
+            background-color: #ff9800;
+            transform: scale(1.1);
+        }
+        .section {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px auto;
+            max-width: 1200px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+            width: 30%;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        .about-section {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px auto;
+            max-width: 800px;
+            box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+        }
+        .contact-section {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px auto;
+            max-width: 800px;
+            box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+        }
+        .social-icons {
+            margin-top: 15px;
+        }
+        .social-icons a {
+            margin: 0 10px;
+            font-size: 24px;
+            color: #2c3e50;
+            text-decoration: none;
+        }
+        .dropdown {
+            display: inline-block;
+            position: relative;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 8px;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+    
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 18px;
+        text-align: left;
+    }
+    th, td {
+        padding: 12px;
+        border: 1px solid #ddd;
+    }
+    th {
+        background-color: #4CAF50;
+        color: white;
+    }
+
+
+    ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    ul li {
+        background: #f4f4f4;
+        margin: 5px 0;
+        padding: 10px;
+        border-radius: 5px;
+    }
+// خاصية البحث عند جدول قائمة المسجلين بالدوره
+.search-form {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.search-modern {
+    width: 320px;
+    padding: 12px 20px;
+    border: 2px solid #2a2ad1;
+    border-radius: 50px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+    background-color: #fff;
+}
+
+.search-modern::placeholder {
+    color: #999;
+    font-size: 15px;
+}
+.search-modern:focus {
+    box-shadow: 0 0 6px rgba(42, 42, 209, 0.3);
+    border-color: #1e1eb8;
+}
+
+
+// نهاية ستايل زر البحث
+
+//تنسيقن صفحة welcome:
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f3f3fc;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.welcome-box {
+    background-color: white;
+    border: 2px solid #2a2ad1;
+    border-radius: 20px;
+    padding: 4ٍ0px;
+    width: 350px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(42, 42, 209, 0.2);
+}
+
+h2 {
+    color: #2a2ad1;
+}
+//تنسيقن صفحة welcome: نهاية
+
+// تنسيق حجم ومكان ال language list 
+.lang-dropdown {
+    width: 130px;
+    padding: 6px 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: #333;
+    cursor: pointer;
+}
+
+.language-selector {
+    position: absolute;
+    top: 120px;
+    left: 100px; 
+    z-index: 999;
+}
+// نهاية تنسيق language list 
+.hint {
+  color: #777;
+  font-size: 12px;
+  display: none;
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدورة</title>
+  <link rel="stylesheet" href="style.css"> <!-- External CSS file -->
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="center-section">
+      <div class="contact-link">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="courses.html">الدورات</a></li>
+          <li><a href="support.html">الدعم الفني 🛠</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2>📌 نموذج تسجيل الدورات</h2>
+
+    <form id="courseForm" action="submit_course.php" method="POST">
+      <label>👤 الاسم الكامل:</label>
+      <input type="text" id="full_name" name="full_name" placeholder="أدخل اسمك الكامل" required>
+      <div id="nameHint" class="hint">ادخل اسمك بالكامل كما في الهوية</div>
+
+      <label>📧 البريد الإلكتروني:</label>
+      <input type="email" id="email" name="email" placeholder="أدخل بريدك الإلكتروني" required>
+
+      <label>⏰ الفترة:</label>
+      <div class="radio-group">
+        <input type="radio" id="morning" name="time" value="صباحية" required>
+        <label for="morning">صباحية</label>
+
+        <input type="radio" id="evening" name="time" value="مسائية">
+        <label for="evening">مسائية</label>
+      </div>
+
+      <label>📚 مستوى الدورة:</label>
+      <select name="level" id="level" required>
+        <option value="">-- اختر مستوى الدورة --</option>
+        <option>مبتدئ</option>
+        <option>متوسط</option>
+        <option>متقدم</option>
+      </select>
+
+      <label>🎯 الهدف من حضور الدورة:</label>
+      <div class="checkbox-group" id="goal-group">
+        <input type="checkbox" id="goal-1" name="goals[]" value="تطوير مهاراتي الوظيفية">
+        <label for="goal-1">تطوير مهاراتي الوظيفية</label>
+
+        <input type="checkbox" id="goal-2" name="goals[]" value="تغيير مجال عملي">
+        <label for="goal-2">تغيير مجال عملي</label>
+
+        <input type="checkbox" id="goal-3" name="goals[]" value="تحسين مهاراتي الشخصية">
+        <label for="goal-3">تحسين مهاراتي الشخصية</label>
+
+        <input type="checkbox" id="goal-4" name="goals[]" value="بدء مشروع خاص">
+        <label for="goal-4">بدء مشروع خاص</label>
+      </div>
+
+      <label>📝 ملاحظات:</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="اكتب أي ملاحظات إضافية"></textarea>
+
+      <div class="btn-container">
+        <button type="submit" class="btn submit-btn">🚀 إرسال الطلب</button>
+        <button type="reset" class="btn reset-btn">🔄 إعادة التعيين</button>
+      </div>
+    </form>
+
+    <a href="courses.html" class="back-btn">🔙 العودة إلى قائمة الدورات</a>
+  </div>
+
+  <div class="contact-bar">
+    <p>📧 Contact us: <a href="mailto:support@bookhive.com">support@bookhive.com</a> | 
+      واتساب <a href="https://wa.me/966567926760">info@bookhive.com</a> | 
+      📞 <a href="tel:+966123456789">+966 123 456 789</a>
+    </p>
+  </div>
+
+  <script>
+    // Focus event to show hint text under full name input
+    const nameInput = document.getElementById('full_name');
+    const nameHint = document.getElementById('nameHint');
+    nameInput.addEventListener('focus', function() {
+      nameHint.style.display = 'block';
+    });
+
+    // Blur event to hide the hint text when leaving the full name input
+    nameInput.addEventListener('blur', function() {
+      nameHint.style.display = 'none';
+    });
+
+    // Focus and blur events to change background color of email input
+    const emailInput = document.getElementById('email');
+    emailInput.addEventListener('focus', function() {
+      this.style.backgroundColor = '#ffffe0';
+    });
+    emailInput.addEventListener('blur', function() {
+      this.style.backgroundColor = '';
+    });
+
+    // Invalid event to alert if wrong email format entered
+    emailInput.addEventListener('invalid', function(event) {
+      alert('⚠ الرجاء إدخال بريد إلكتروني صحيح!');
+    });
+
+    // Dblclick event on goal checkboxes to alert user
+    const goalsCheckboxes = document.querySelectorAll('#goal-group input[type="checkbox"]');
+    goalsCheckboxes.forEach(function(checkbox) {
+      checkbox.addEventListener('dblclick', function() {
+        alert('✔ تم النقر مرتين على هدف حضور.');
+      });
+    });
+
+    // Confirmation message before form submission
+    document.getElementById('courseForm').addEventListener('submit', function(event) {
+      const checkboxes = document.querySelectorAll('#goal-group input[type="checkbox"]');
+      const isChecked = Array.from(checkboxes).some(checkbox => checkbox.checked);
+      if (!isChecked) {
+        alert("يرجى اختيار هدف واحد على الأقل من حضور الدورة.");
+        event.preventDefault();
+        return;
+      }
+      if (!confirm('هل أنت متأكد أنك تريد إرسال النموذج؟')) {
+        event.preventDefault();
+      }
+    });
+
+    // Confirmation message before resetting the form
+    document.getElementById('courseForm').addEventListener('reset', function(event) {
+      if (!confirm('❓ هل أنت متأكد أنك تريد إعادة تعيين البيانات؟')) {
+        event.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
